@@ -8,10 +8,11 @@
 2. 注入第三方平台参数，同时初始化:
 
 ```
-    TPManager.get().inject(object);
+TPManager.get().inject(object);
 ```
 
-    eg:
+**eg:**
+
 ```
 //1.实现WXDelegate接口
 public class WXConfig implements WXDelegate {
@@ -35,3 +36,4 @@ public class WXConfig implements WXDelegate {
 //2.将其注入TPManager
 TPManager.get().inject(new WXConfig());//注入微信参数
 ```
+3.实现第三方平台的指定功能，具体事项参照右侧文档
