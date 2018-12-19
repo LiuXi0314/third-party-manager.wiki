@@ -39,4 +39,4 @@ TPManager.get().inject(new WXConfig());//注入微信参数
 3.实现第三方平台的指定功能，具体事项参照右侧文档
 
 **eg:**
-[微信文档](https://github.com/LiuXi0314/third-party-manager/wiki/%E5%BE%AE%E4%BF%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+[微信开发文档](https://github.com/LiuXi0314/third-party-manager/wiki/%E5%BE%AE%E4%BF%A1%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
