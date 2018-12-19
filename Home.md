@@ -1,1 +1,2 @@
-Welcome to the third-party-manager wiki!
+基本使用指南
+==================
